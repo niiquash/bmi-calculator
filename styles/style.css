@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a2e;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+main {
+  /* border: 1px solid white; */
+  border-radius: 12px;
+  box-shadow: 0 0px 8px rgba(255, 255, 255, 0.5);
+  width: 375px;
+  padding: 32px;
+  background-color: #0f3460;
+}
+
+.form-container h1 {
+  color: white;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.form label {
+  text-align: center;
+  display: block;
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+  line-height: 130%;
+  margin-bottom: 16px;
+}
+
+.form input {
+  display: block;
+  font-family: "Roboto", sans-serif;
+  padding: 8px 12px;
+  border-radius: 6px;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.form button {
+  border: none;
+  padding: 8px 12px;
+  margin-bottom: 24px;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  font-weight: 18px;
+  cursor: pointer;
+}
+
+.bmi-result-container {
+  color: white;
+}
